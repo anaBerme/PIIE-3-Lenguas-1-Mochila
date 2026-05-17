@@ -1,0 +1,6 @@
+{
+  "name": "PIIE Lenguas Digital & STEAM",
+  "description": "Website for PIIE Lenguas Digital & STEAM project",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
